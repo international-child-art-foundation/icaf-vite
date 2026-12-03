@@ -10,24 +10,37 @@ export const creativeOfficerData: IGroupsAndMembers[] = [
     members: [{ name: 'Sarita Lewis', link: 'https://sarita-lewis.com/' }],
   },
   {
-    name: 'Creative Directors',
+    name: 'Creative Director',
     members: [
       {
         name: 'Jia Yu',
       },
-      {
-        name: 'Mark Forton',
-        link: 'https://mafmovement.com/',
-      },
+      
     ],
   },
   {
-    name: 'Graphic Designer',
-    members: [{ name: 'Zhiyao Ji' }],
+    name: 'Editorial Designer',
+    members: [
+      {
+      name: 'Daria Shalmina'
+    },
+    
+  ],
+  },
+  {
+    name: 'Graphic Artists',
+    members: [
+      {
+        name: 'Zhiyao Ji'
+      },
+      {
+        name: 'Olivia Xinyuan Xu'
+      }
+    ]
   },
   {
     name: 'Social Media',
-    members: [{ name: 'Alysa Harbilas' }],
+    members: [{ name: 'Chrissie Loomis' }],
   },
   {
     name: 'Videographer',
@@ -37,6 +50,10 @@ export const creativeOfficerData: IGroupsAndMembers[] = [
     name: 'Communication Officer',
     members: [{ name: 'Faith Antonioni' }],
   },
+  {
+    name: 'Webmaster',
+    members:[{name: 'Mina Abadeer', link: 'https://linkedin.com/in/mina-abadeer-6794041a0'}]
+  }
 ];
 
 export const TeamCardData: ITeamCardData[] = [

@@ -12,6 +12,7 @@ import { Link } from 'react-router-dom';
 import { useState } from 'react';
 import { useGlobalContext } from './GlobalContext';
 import { submitContactMessage } from '@/api/public';
+import { TikTokIcon } from '@/shared/assets/icons/TikTokIcon';
 
 const icons = [
   {
@@ -43,6 +44,11 @@ const icons = [
     SVGcomponent: LinkedinIcon,
     altText: 'Linkedin link',
     href: 'https://www.linkedin.com/company/international-child-art-foundation',
+  },
+  {
+    SVGcomponent: TikTokIcon,
+    altText: 'TikTok link',
+    href: 'https://www.tiktok.com/@intlchildartfoundation'
   },
 ];
 

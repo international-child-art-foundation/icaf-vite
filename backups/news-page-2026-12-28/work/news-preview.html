@@ -1,0 +1,66 @@
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Open+Sans:wght@400;500;600&display=swap');
+#icaf-news-preview{--news-blue:light-dark(#134380,#9fc5ff);--news-ink:light-dark(#202d3b,#edf2fa);--news-muted:light-dark(#586473,#b4c0d0);--news-paper:light-dark(#fff,#17212f);--news-soft:light-dark(#f1f6fb,#202f42);--news-line:light-dark(#e1e7ed,#3b4859);background:var(--news-paper);color:var(--news-ink);font:14px/1.6 'Open Sans',sans-serif;border-radius:12px;overflow:hidden}
+#icaf-news-preview *{box-sizing:border-box}
+#icaf-news-preview .news-brand{padding:19px 6%;border-bottom:1px solid var(--news-line);display:flex;align-items:center;gap:15px}
+#icaf-news-preview .news-logo{font:800 28px Montserrat,sans-serif;letter-spacing:-1.5px;color:var(--news-blue)}
+#icaf-news-preview .news-foundation{font-size:11px;line-height:1.4;color:var(--news-muted);max-width:180px}
+#icaf-news-preview .news-main{padding:30px 6% 36px}
+#icaf-news-preview .news-breadcrumb{font-size:11px;color:var(--news-muted);margin-bottom:23px}
+#icaf-news-preview .news-kicker{font-size:10px;font-weight:700;letter-spacing:1.8px;text-transform:uppercase;color:var(--news-blue)}
+#icaf-news-preview h1{font:800 clamp(34px,6vw,54px)/1.1 Montserrat,sans-serif;color:var(--news-blue);letter-spacing:-1.8px;margin:8px 0 14px}
+#icaf-news-preview .news-intro{margin:0;max-width:480px;font-size:15px;color:var(--news-muted)}
+#icaf-news-preview .news-colors{display:flex;gap:5px;margin:23px 0 29px}
+#icaf-news-preview .news-colors span{width:30px;height:4px;border-radius:4px;background:#0286c3}
+#icaf-news-preview .news-colors span:nth-child(2){background:#168c39}#icaf-news-preview .news-colors span:nth-child(3){background:#fbb22e}#icaf-news-preview .news-colors span:nth-child(4){background:#ee2f4d}#icaf-news-preview .news-colors span:nth-child(5){background:#834cad}
+#icaf-news-preview .news-feature{background:var(--news-soft);border-radius:12px;padding:26px 30px;position:relative;border-left:4px solid var(--news-blue);margin-bottom:31px}
+#icaf-news-preview h2{font:700 25px/1.35 Montserrat,sans-serif;letter-spacing:-.6px;margin:10px 0 15px;max-width:600px}
+#icaf-news-preview .news-meta{font-size:12px;color:var(--news-muted);display:flex;gap:9px;flex-wrap:wrap}
+#icaf-news-preview .news-action{display:inline-flex;align-items:center;gap:12px;margin-top:20px;color:var(--news-blue);font-weight:700;font-size:12px}
+#icaf-news-preview .news-section{display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-bottom:1px solid var(--news-line);padding-bottom:12px}
+#icaf-news-preview .news-section h3{font:700 18px Montserrat,sans-serif;margin:0}
+#icaf-news-preview .news-section span{font-size:11px;color:var(--news-muted)}
+#icaf-news-preview .news-row{display:grid;grid-template-columns:78px 1fr 22px;gap:20px;align-items:start;padding:var(--news-row-space,23px) 0;border-bottom:1px solid var(--news-line)}
+#icaf-news-preview .news-kind{font-size:10px;font-weight:600;color:var(--news-blue);padding-top:3px;display:flex;gap:6px;align-items:center}
+#icaf-news-preview .news-row h4{font:600 17px/1.5 Montserrat,sans-serif;margin:0 0 8px;letter-spacing:-.25px}
+#icaf-news-preview .news-arrow{color:var(--news-blue);font-size:20px}
+#icaf-news-preview .news-note{font-size:10px;color:var(--news-muted);text-align:right;margin:16px 0 0}
+@media(max-width:520px){#icaf-news-preview .news-main{padding:24px 6%}#icaf-news-preview .news-feature{padding:22px}#icaf-news-preview h2{font-size:21px}#icaf-news-preview .news-row{grid-template-columns:1fr 20px;gap:5px 10px}#icaf-news-preview .news-kind{grid-column:1/-1}#icaf-news-preview .news-section{align-items:start}#icaf-news-preview .news-section span{max-width:90px;text-align:right}}
+</style>
+<section id="icaf-news-preview" aria-label="ICAF news page design preview">
+  <header class="news-brand"><span class="news-logo">ICAF</span><span class="news-foundation">International Child Art Foundation</span></header>
+  <main class="news-main">
+    <div class="news-breadcrumb">Home &nbsp; / &nbsp; News &amp; events &nbsp; / &nbsp; News</div>
+    <div class="news-kicker">The latest from ICAF</div>
+    <h1>Small voices.<br>Big stories.</h1>
+    <p class="news-intro">News, ideas, and moments celebrating children's creativity around the world.</p>
+    <div class="news-colors" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+    <article class="news-feature" aria-label="Featured story">
+      <div class="news-kicker">In the spotlight</div>
+      <h2>Bringing the world together through children's art</h2>
+      <div class="news-meta"><span>Publication name</span><span aria-hidden="true">·</span><span>Washington, D.C.</span><span aria-hidden="true">·</span><span>Dec 18, 2026</span></div>
+      <span class="news-action">Read the story <span aria-hidden="true">↗</span></span>
+    </article>
+    <div class="news-section"><h3>Latest news</h3><span>Stories &amp; conversations</span></div>
+    <article class="news-row"><span class="news-kind">↗ &nbsp; ARTICLE</span><div><h4>Why creativity belongs at the heart of every child's education</h4><div class="news-meta"><span>Publication name</span><span>·</span><span>Dec 12, 2026</span></div></div><span class="news-arrow" aria-hidden="true">↗</span></article>
+    <article class="news-row"><span class="news-kind">♫ &nbsp; AUDIO</span><div><h4>A conversation about art, empathy, and the next generation</h4><div class="news-meta"><span>Podcast name</span><span>·</span><span>Dec 5, 2026</span></div></div><span class="news-arrow" aria-hidden="true">↗</span></article>
+    <article class="news-row"><span class="news-kind">↗ &nbsp; ARTICLE</span><div><h4>Young artists share their vision for a more peaceful world</h4><div class="news-meta"><span>Publication name</span><span>·</span><span>Nov 28, 2026</span></div></div><span class="news-arrow" aria-hidden="true">↗</span></article>
+    <p class="news-note">Design concept · Sample stories and dates</p>
+  </main>
+</section>
+<script>
+(() => {
+  const root = document.getElementById('icaf-news-preview');
+  const options = { spacing: 23, expressiveHeading: true };
+  function render() {
+    root.style.setProperty('--news-row-space', options.spacing + 'px');
+    root.querySelector('h1').innerHTML = options.expressiveHeading ? 'Small voices.<br>Big stories.' : 'News';
+  }
+  render();
+  if (globalThis.Tweak) {
+    const tweak = new Tweak({ container: root, onChange: render });
+    tweak.addSlider(options, 'spacing', { label: 'Story spacing', min: 16, max: 32, unit: 'px' });
+    tweak.addToggle(options, 'expressiveHeading', { label: 'Expressive headline' });
+  }
+})();
+</script>
